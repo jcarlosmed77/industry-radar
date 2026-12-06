@@ -1,5 +1,5 @@
 {
-  "updated_at": "05/12/2026 20:14",
+  "updated_at": "06/12/2026 20:14",
   "articles": [
     {
       "tag": "AdTech & Medios",
@@ -20,9 +20,9 @@
     {
       "tag": "Inteligencia Artificial",
       "time": "Hoy",
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
       "source": "TechCrunch AI"
     }
   ]
