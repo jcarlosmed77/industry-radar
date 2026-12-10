@@ -1,28 +1,28 @@
 {
-  "updated_at": "08/12/2026 23:24",
+  "updated_at": "10/12/2026 02:45",
   "articles": [
     {
       "tag": "AdTech & Medios",
       "time": "Hoy",
-      "title": "Magnite Buys Yospace To Bring Better Programmatic Ads To Live Sports",
-      "summary": "Sell-side ad platform Magnite announced on Tuesday it’s acquiring Yospace, a UK-based server-side ad insertion company. Magnite expects to close the deal in January. Yospace specializes in dynamic ad insertion technology...",
-      "link": "https://www.adexchanger.com/tv/magnite-buys-yospace-to-bring-better-programmatic-ads-to-live-sports/",
+      "title": "How Monique Priestley Won An Unlikely Vermont State Senate Race As A Privacy Lawmaker",
+      "summary": "The LinkedIn ad tech scene may be the butt of many a joke. But it has proven real-world attribution. At least for Monique Priestley, a legislator in the Vermont statehouse for the past four years who, last month, won a s...",
+      "link": "https://www.adexchanger.com/privacy/how-monique-priestley-won-an-unlikely-vermont-state-senate-race-as-a-privacy-lawmaker/",
       "source": "AdExchanger"
     },
     {
       "tag": "Estrategia Digital",
       "time": "Hoy",
-      "title": "Ad Tech Briefing: How Amazon and Google will rewrite the rules of ad impression counting in 2027",
-      "summary": "Nearly a decade after industry measurement standards changed, two of of the industry's largest platforms are overhauling accounting practices, promising better ROAS and viewability.",
-      "link": "https://digiday.com/media-buying/ad-tech-briefing-how-amazon-and-google-will-rewrite-the-rules-of-ad-impression-counting-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "title": "What agencies should look for when buying AVOD streaming",
+      "summary": "Cierra Prince, vp of ads measurement, Tubi Sometime during every agency’s next quarterly business review, a client will ask what the streaming budget actually delivered. Not the reach, not the impressions, but what it ac...",
+      "link": "https://digiday.com/sponsored/what-agencies-should-look-for-when-buying-avod-streaming/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
       "source": "Digiday"
     },
     {
       "tag": "Inteligencia Artificial",
       "time": "Hoy",
-      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building ...",
-      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+      "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
       "source": "TechCrunch AI"
     }
   ]
