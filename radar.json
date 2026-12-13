@@ -1,14 +1,6 @@
 {
-  "updated_at": "12/12/2026 05:39",
+  "updated_at": "13/12/2026 04:12",
   "articles": [
-    {
-      "tag": "AdTech & Medios",
-      "time": "Hoy",
-      "title": "Why AI Startup Veylan Sees Marketing Tech Becoming The New Enterprise Harness (Whatever That Means)",
-      "summary": "When personal computers became a de facto part of people’s work lives, the metaphors of adoption were all about modern workaday experiences. You have a “desktop,” you do your work in an “office” and you check a “mail inb...",
-      "link": "https://www.adexchanger.com/ai/why-ai-startup-veylan-sees-marketing-tech-becoming-the-new-enterprise-harness-whatever-that-means/",
-      "source": "AdExchanger"
-    },
     {
       "tag": "Estrategia Digital",
       "time": "Hoy",
@@ -20,9 +12,9 @@
     {
       "tag": "Inteligencia Artificial",
       "time": "Hoy",
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
       "source": "TechCrunch AI"
     }
   ]
