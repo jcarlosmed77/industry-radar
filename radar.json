@@ -1,28 +1,28 @@
 {
-  "updated_at": "15/12/2026 09:55",
+  "updated_at": "16/12/2026 05:48",
   "articles": [
     {
       "tag": "AdTech & Medios",
       "time": "Hoy",
-      "title": "When Ads Enter The Chat",
-      "summary": "Sam Cox was fixing a car when he realized the purchase funnel was dead. He’d gone to a chatbot to figure out what was wrong with the car. He wasn’t there to shop, just to troubleshoot his problem. After some back and for...",
-      "link": "https://www.adexchanger.com/adexchanger-talks/when-ads-enter-the-chat/",
+      "title": "ChatGPT Has A Business Directory. How Much Can Brands Control What It Says?",
+      "summary": "In November, OpenAI started letting eligible companies claim a verified business profile in ChatGPT. These companies can update their details, connect product feeds and see aggregated data on how people find them. If you...",
+      "link": "https://www.adexchanger.com/data-driven-thinking/chatgpt-has-a-business-directory-how-much-can-brands-control-what-it-says/",
       "source": "AdExchanger"
     },
     {
       "tag": "Estrategia Digital",
       "time": "Hoy",
-      "title": "Programmatic’s supply chain falls short of buyers’ demands as agencies seek to tighten control",
-      "summary": "New research from Jounce Media exposes the delta between buyers’ programmatic preferences and reality, as agencies reassess their reliance on third parties, prepare for agentic buying.",
-      "link": "https://digiday.com/media-buying/programmatics-supply-chain-falls-short-of-buyers-demands-as-agencies-seek-to-tighten-control/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "title": "Marketers seeking distinctive ads mull limits of creator-led production",
+      "summary": "Brands are paying more for creators to produce their ads, but can they balance the hands-off approach recommended for influencers with the need for consistent, distinctive branding in creative?",
+      "link": "https://digiday.com/marketing/marketers-seeking-distinctive-ads-mull-limits-of-creator-led-production/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
       "source": "Digiday"
     },
     {
       "tag": "Inteligencia Artificial",
       "time": "Hoy",
-      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-      "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "summary": "Muse app will be available only on iOS in India at launch",
+      "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
       "source": "TechCrunch AI"
     }
   ]
