@@ -1,28 +1,20 @@
 {
-  "updated_at": "22/12/2026 19:01",
+  "updated_at": "23/12/2026 18:53",
   "articles": [
-    {
-      "tag": "AdTech & Medios",
-      "time": "Hoy",
-      "title": "How The Business Of Streaming TV Will Transform In 2027",
-      "summary": "2026 was a big year for streaming TV, with continued audience growth, major live sports moments and advances in advertising. As the industry matures, the focus is shifting toward getting value out of that growth, from im...",
-      "link": "https://www.adexchanger.com/content-studio/how-the-business-of-streaming-tv-will-transform-in-2027/",
-      "source": "AdExchanger"
-    },
     {
       "tag": "Estrategia Digital",
       "time": "Hoy",
-      "title": "WTF is Global Privacy Control, and why did Apple just build it into Safari",
-      "summary": "Apple didn’t invent Global Privacy Control, but putting it in Safari changes who has to care.",
-      "link": "https://digiday.com/marketing/wtf-is-global-privacy-control-and-why-did-apple-just-build-it-into-safari/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "title": "How Wendy’s and Asics drove full-funnel outcomes with Sponsored Snaps",
+      "summary": "Partner insights from Snap, Inc. As consumers spend more time communicating through private messages on social media, platforms are beginning to introduce advertising into spaces traditionally reserved for conversations ...",
+      "link": "https://digiday.com/sponsored/how-wendys-and-asics-drove-full-funnel-outcomes-with-sponsored-snaps/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
       "source": "Digiday"
     },
     {
       "tag": "Inteligencia Artificial",
       "time": "Hoy",
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the fr...",
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "source": "TechCrunch AI"
     }
   ]
