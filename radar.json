@@ -1,20 +1,28 @@
 {
-  "updated_at": "23/12/2026 18:53",
+  "updated_at": "24/12/2026 18:34",
   "articles": [
+    {
+      "tag": "AdTech & Medios",
+      "time": "Hoy",
+      "title": "All I Want for Christmas Is Parental Control Over Streaming Ads",
+      "summary": "For those of us who’ve spent our careers working in digital advertising, media and streaming, there’s plenty to wish for this Christmas: Greater transparency in programmatic. Better measurement standards. A more unified ...",
+      "link": "https://www.adexchanger.com/on-tv-and-video/all-i-want-for-christmas-is-parental-control-over-streaming-ads/",
+      "source": "AdExchanger"
+    },
     {
       "tag": "Estrategia Digital",
       "time": "Hoy",
-      "title": "How Wendy’s and Asics drove full-funnel outcomes with Sponsored Snaps",
-      "summary": "Partner insights from Snap, Inc. As consumers spend more time communicating through private messages on social media, platforms are beginning to introduce advertising into spaces traditionally reserved for conversations ...",
-      "link": "https://digiday.com/sponsored/how-wendys-and-asics-drove-full-funnel-outcomes-with-sponsored-snaps/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "title": "Digiday’s guide to what’s in and out for publishers in 2027",
+      "summary": "2026 was the year Google Zero went from publisher bogeyman to planning assumption. Here’s Digiday’s guide to what’s in and out for publishers in 2027.",
+      "link": "https://digiday.com/media/digidays-guide-to-whats-in-and-out-for-publishers-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
       "source": "Digiday"
     },
     {
       "tag": "Inteligencia Artificial",
       "time": "Hoy",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the fr...",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "title": "Why tech made us feel insane this year",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
       "source": "TechCrunch AI"
     }
   ]
