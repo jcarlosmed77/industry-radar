@@ -1,28 +1,28 @@
 {
-  "updated_at": "27/12/2026 17:56",
+  "updated_at": "28/12/2026 22:14",
   "articles": [
     {
       "tag": "AdTech & Medios",
       "time": "Hoy",
-      "title": "All I Want For Christmas Is Parental Control Over Streaming Ads",
-      "summary": "For those of us who’ve spent our careers working in digital advertising, media and streaming, there’s plenty to wish for this Christmas: Greater transparency in programmatic. Better measurement standards. A more unified ...",
-      "link": "https://www.adexchanger.com/on-tv-and-video/all-i-want-for-christmas-is-parental-control-over-streaming-ads/",
+      "title": "Inaccurate Identity Data: Who Pays The Price",
+      "summary": "The advertising industry has invested heavily in identity resolution and addressability. But as advertisers rely on identity data to inform their programmatic media investments, two questions go largely unasked: What is ...",
+      "link": "https://www.adexchanger.com/content-studio/inaccurate-identity-data-who-pays-the-price/",
       "source": "AdExchanger"
     },
     {
       "tag": "Estrategia Digital",
       "time": "Hoy",
-      "title": "As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027",
-      "summary": "Walmart’s ad business surges with Vizio, Vibe.co and new DSP ties, but Amazon still dominates and measurement gaps persist.",
-      "link": "https://digiday.com/marketing/as-amazon-towers-over-retail-media-walmart-is-closing-in-with-a-bigger-ad-tech-arsenal-for-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "title": "A timeline of the major deals between publishers and AI tech companies in 2026",
+      "summary": "Here’s a list of all the major deals signed between publishers and AI tech companies in 2026, as commercial relationships expanded.",
+      "link": "https://digiday.com/media/a-timeline-of-the-major-deals-between-publishers-and-ai-tech-companies-in-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
       "source": "Digiday"
     },
     {
       "tag": "Inteligencia Artificial",
       "time": "Hoy",
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "title": "Can a word-guessing game keep AI under control?",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
       "source": "TechCrunch AI"
     }
   ]
