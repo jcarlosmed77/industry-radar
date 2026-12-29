@@ -1,28 +1,28 @@
 {
-  "updated_at": "28/12/2026 22:14",
+  "updated_at": "29/12/2026 19:48",
   "articles": [
     {
       "tag": "AdTech & Medios",
       "time": "Hoy",
-      "title": "Inaccurate Identity Data: Who Pays The Price",
-      "summary": "The advertising industry has invested heavily in identity resolution and addressability. But as advertisers rely on identity data to inform their programmatic media investments, two questions go largely unasked: What is ...",
-      "link": "https://www.adexchanger.com/content-studio/inaccurate-identity-data-who-pays-the-price/",
+      "title": "2026 Was Ad Tech’s ‘Everything Must Go’ Year For Deals",
+      "summary": "If you were hoping 2026 would be the year independent ad tech got its swagger back, sorry. Yes, there were a lot of splashy headlines: Publicis bought LiveRamp for $2.2 billion, Fox bought Roku for $22 billion, Nielsen b...",
+      "link": "https://www.adexchanger.com/investment/2026-was-ad-techs-everything-must-go-year-for-deals/",
       "source": "AdExchanger"
     },
     {
       "tag": "Estrategia Digital",
       "time": "Hoy",
-      "title": "A timeline of the major deals between publishers and AI tech companies in 2026",
-      "summary": "Here’s a list of all the major deals signed between publishers and AI tech companies in 2026, as commercial relationships expanded.",
-      "link": "https://digiday.com/media/a-timeline-of-the-major-deals-between-publishers-and-ai-tech-companies-in-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "title": "Here are the biggest moments in AI for publishers across 2026",
+      "summary": "From AI licensing deals to Google search changes, these were the biggest moments that reshaped publishers’ relationship with AI in 2026.",
+      "link": "https://digiday.com/media/here-are-the-biggest-moments-in-ai-for-publishers-across-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
       "source": "Digiday"
     },
     {
       "tag": "Inteligencia Artificial",
       "time": "Hoy",
-      "title": "Can a word-guessing game keep AI under control?",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
       "source": "TechCrunch AI"
     }
   ]
